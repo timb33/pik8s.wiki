@@ -5,8 +5,8 @@ Welcome to the pik8s wiki!
 * Once complete, unplug the SD card and immediately plugged it back in.
 * sdcard shows up as drive.
 * Adjust and drag in two files from this repo, 
-* * user-data, changes ubuntu's default password
-* * network-config, connects to an access point, sets a static IP (e.g. 192.168.1.91) for the sdcard
+1. user-data, changes ubuntu's default password and sets hostname to e.g. piubuntu91
+2. network-config, connects to an access point, sets a static IP (e.g. 192.168.1.91) for the sdcard
 * plug in the sdcard to the pi, and leave it alone for a few minutes (it doesn't show up when I scan my nw, i don't know why)
 * restart the same pi and this time after it's booted up, it shows up on your lan on the expected static IP.
 * This first pi is now running.
