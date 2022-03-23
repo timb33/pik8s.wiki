@@ -1,7 +1,7 @@
 Welcome to the pik8s wiki!
 
 # Install
-* (using Windows) install Ubuntu2004lts image (from here: ) using Raspberry Pi imager (from here: )
+* (using Windows) and using Raspberry Pi imager, install 64bit Ubuntu2004lts image via: "other general-purpose OS>Ubuntu>Ubuntu server 2004lts"
 * Once complete, unplug the SD card and immediately plugged it back in.
 * sdcard shows up as drive.
 * Adjust and drag in two files from this repo, 
