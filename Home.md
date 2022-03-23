@@ -1,6 +1,6 @@
 Welcome to the pik8s wiki!
 
-# Install
+## Install OS and setup cards
 * (using Windows) and using Raspberry Pi imager, install 64bit Ubuntu2004lts image via: "other general-purpose OS>Ubuntu>Ubuntu server 2004lts"
 * Once complete, unplug the SD card and immediately plugged it back in.
 * sdcard shows up as drive.
@@ -20,7 +20,7 @@ Welcome to the pik8s wiki!
 * sudo snap install microk8s --classic
 * then you can start adding worker nodes (on other pi's) via: sudo microk8s.add-node
 
-## Install MicroK8s worker
+## Install MicroK8s worker - do once per node
 * Repeat the master setup, but put this worker node on its own different IP (e.g. 192.168.1.92)
 * then... 
 * sudo nano /boot/firmware/cmdline.txt   <- do same as before
